@@ -1,8 +1,8 @@
 {
-  "versionCode": 7,
-  "versionName": "1.6",
-  "apkUrl": "https://wiss-pike.github.io/ReaderPro-1.6.apk",
-  "sizeBytes": 1489879,
-  "sha256": "8BDF37B4B92B9D0FB0C65D236188AAEED4F09105C6421EF281DC1671EF9BAB46",
-  "notes": "改版书架、阅读工具栏和排版设置。应用图标统一采用 SVG 矢量路径。"
+  "versionCode": 8,
+  "versionName": "1.6.1",
+  "apkUrl": "https://wiss-pike.github.io/ReaderPro-1.6.1.apk",
+  "sizeBytes": 1489883,
+  "sha256": "57B78A1404A6DDF62B56BEDE407D3BFFD4A1C08CE84E482866DDDA22AE1E9DE4",
+  "notes": "修复夜间阅读时状态栏和系统导航图标的对比度。包含 v1.6 的书架、阅读工具栏、排版设置和 SVG 图标改版。"
 }
