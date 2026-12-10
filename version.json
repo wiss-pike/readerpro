@@ -1,8 +1,8 @@
 {
-  "versionCode": 10,
-  "versionName": "1.6.3",
-  "apkUrl": "https://wiss-pike.github.io/ReaderPro-1.6.3.apk",
-  "sizeBytes": 1509023,
-  "sha256": "530DAE60FDD85994A5ECF21F65446A6BCA82E42E345B4226131AAC2D3711664F",
-  "notes": "更换应用图标：暖金日光与翻开的书，并提供自适应前台图标资源。"
+  "versionCode": 11,
+  "versionName": "1.6.4",
+  "apkUrl": "https://wiss-pike.github.io/Foliodawn-1.6.4.apk",
+  "sizeBytes": 1667743,
+  "sha256": "D38A08A097A93BB79B0E3191CC10BC1FDA09E13263A8BB903ED25348B33CDE80",
+  "notes": "应用名称改为 Foliodawn；书架上的书籍统一使用暖金日光与翻开的书封面图。"
 }

@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>书库 ReaderPro 1.6.3 · 本地电子书阅读器</title>
+<title>Foliodawn 1.6.4 · 本地电子书阅读器</title>
 <style>
   :root{
     --bg:#0e1116; --panel:#161b22; --line:#232a34;
@@ -140,7 +140,7 @@
       <path d="M35 45C54 49 71 66 81 86C96 76 114 73 129 77" fill="none" stroke="#FFF8E8" stroke-width="1.25" stroke-linecap="round" opacity=".85"/>
     </svg>
   </div>
-  <h1>书库 ReaderPro<span class="ver">v1.6.3</span></h1>
+  <h1>Foliodawn<span class="ver">v1.6.4</span></h1>
   <p class="sub">本地 EPUB / PDF / FB2 / TXT 阅读器 · 无广告 · 不联网 · 自用</p>
 
   <div class="btns">
@@ -152,7 +152,7 @@
   </div>
 
   <div class="meta">
-    <span>大小 <b>1.44 MB</b></span>
+    <span>大小 <b>1.59 MB</b></span>
     <span>系统 <b>Android 8.0+</b></span>
     <span>架构 <b>通用</b></span>
     <span>签名 <b>v2 已验证</b></span>
@@ -199,12 +199,14 @@
   <p style="font-size:13px;color:var(--muted);margin-bottom:10px">
     下载后可核对 SHA-256，确保文件完整：
   </p>
-  <p><code>530DAE60FDD85994A5ECF21F65446A6BCA82E42E345B4226131AAC2D3711664F</code></p>
+  <p><code>D38A08A097A93BB79B0E3191CC10BC1FDA09E13263A8BB903ED25348B33CDE80</code></p>
 </section>
 
 <section>
   <h2>更新记录</h2>
   <div class="log">
+    <h3>v1.6.4</h3>
+    <ul><li>应用名称改为 Foliodawn；书架上的书籍统一使用暖金日光与翻开的书封面图。</li></ul>
     <h3>v1.6.3</h3>
     <ul><li>更换应用图标：暖金日光与翻开的书，并提供自适应前台图标资源。</li></ul>
     <h3>v1.6.2</h3>
@@ -242,7 +244,7 @@
 </section>
 
 <footer>
-  书库 ReaderPro · 个人自用重实现，不使用任何第三方商业应用的名称、图标或私有组件<br>
+  Foliodawn · 个人自用重实现，不使用任何第三方商业应用的名称、图标或私有组件<br>
   基于 Android Jetpack Compose · Room · StaticLayout 自研分页
 </footer>
 
@@ -251,7 +253,7 @@
 <script>
 // APK 以 base64 内嵌，点击时转 Blob 下载，单文件即可分发
 // 部署版：APK 与本页面同目录，直接链接下载
-function dl(){ location.href="ReaderPro-1.6.3.apk"; }
+function dl(){ location.href="Foliodawn-1.6.4.apk"; }
 function dl_unused(){
   const bin = atob(B64);
   const bytes = new Uint8Array(bin.length);
@@ -259,7 +261,7 @@ function dl_unused(){
   const blob = new Blob([bytes], {type: 'application/vnd.android.package-archive'});
   const a = document.createElement('a');
   a.href = URL.createObjectURL(blob);
-  a.download = 'ReaderPro-1.6.3.apk';
+  a.download = 'Foliodawn-1.6.4.apk';
   document.body.appendChild(a);
   a.click();
   setTimeout(() => { URL.revokeObjectURL(a.href); a.remove(); }, 1500);
