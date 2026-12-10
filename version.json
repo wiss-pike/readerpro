@@ -1,8 +1,8 @@
 {
-  "versionCode": 8,
-  "versionName": "1.6.1",
-  "apkUrl": "https://wiss-pike.github.io/ReaderPro-1.6.1.apk",
+  "versionCode": 9,
+  "versionName": "1.6.2",
+  "apkUrl": "https://wiss-pike.github.io/ReaderPro-1.6.2.apk",
   "sizeBytes": 1489883,
-  "sha256": "57B78A1404A6DDF62B56BEDE407D3BFFD4A1C08CE84E482866DDDA22AE1E9DE4",
-  "notes": "修复夜间阅读时状态栏和系统导航图标的对比度。包含 v1.6 的书架、阅读工具栏、排版设置和 SVG 图标改版。"
+  "sha256": "3E55C6C8AC060874186CDB07D5E0D40DF8F9602FDAB5A4157D031D7D9DD1931E",
+  "notes": "修复点按和横向滑动翻页，改善跨章翻页、书签和断点定位。EPUB 优先显示原书目录，并支持跳到同一章节文件内的指定段落。改善 FB2 和 TXT 章节标题，PDF 可按页跳转。"
 }

@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>书库 ReaderPro 1.6.1 · 本地电子书阅读器</title>
+<title>书库 ReaderPro 1.6.2 · 本地电子书阅读器</title>
 <style>
   :root{
     --bg:#0e1116; --panel:#161b22; --line:#232a34;
@@ -13,7 +13,7 @@
   body{
     background:var(--bg); color:var(--fg);
     font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;
-    line-height:1.6.15; -webkit-font-smoothing:antialiased;
+    line-height:1.6.25; -webkit-font-smoothing:antialiased;
   }
   .wrap{max-width:960px;margin:0 auto;padding:0 20px 80px}
   header{
@@ -124,7 +124,7 @@
       <rect x="50" y="64" width="16" height="4.5" rx="2" fill="#5B8DEF"/>
     </svg>
   </div>
-  <h1>书库 ReaderPro<span class="ver">v1.6.1</span></h1>
+  <h1>书库 ReaderPro<span class="ver">v1.6.2</span></h1>
   <p class="sub">本地 EPUB / PDF / FB2 / TXT 阅读器 · 无广告 · 不联网 · 自用</p>
 
   <div class="btns">
@@ -183,12 +183,14 @@
   <p style="font-size:13px;color:var(--muted);margin-bottom:10px">
     下载后可核对 SHA-256，确保文件完整：
   </p>
-  <p><code>57B78A1404A6DDF62B56BEDE407D3BFFD4A1C08CE84E482866DDDA22AE1E9DE4</code></p>
+  <p><code>3E55C6C8AC060874186CDB07D5E0D40DF8F9602FDAB5A4157D031D7D9DD1931E</code></p>
 </section>
 
 <section>
   <h2>更新记录</h2>
   <div class="log">
+    <h3>v1.6.2</h3>
+    <ul><li>修复点按和横向滑动翻页，改善跨章翻页、书签和断点定位。EPUB 优先显示原书目录，并支持跳到同一章节文件内的指定段落。改善 FB2 和 TXT 章节标题，PDF 可按页跳转。</li></ul>
     <h3>v1.6.1</h3>
     <ul><li>修复夜间阅读时状态栏和系统导航图标的对比度。包含 v1.6 的书架、阅读工具栏、排版设置和 SVG 图标改版。</li></ul>
     <h3>v1.6</h3>
@@ -231,7 +233,7 @@
 <script>
 // APK 以 base64 内嵌，点击时转 Blob 下载，单文件即可分发
 // 部署版：APK 与本页面同目录，直接链接下载
-function dl(){ location.href="ReaderPro-1.6.1.apk"; }
+function dl(){ location.href="ReaderPro-1.6.2.apk"; }
 function dl_unused(){
   const bin = atob(B64);
   const bytes = new Uint8Array(bin.length);
@@ -239,7 +241,7 @@ function dl_unused(){
   const blob = new Blob([bytes], {type: 'application/vnd.android.package-archive'});
   const a = document.createElement('a');
   a.href = URL.createObjectURL(blob);
-  a.download = 'ReaderPro-1.6.1.apk';
+  a.download = 'ReaderPro-1.6.2.apk';
   document.body.appendChild(a);
   a.click();
   setTimeout(() => { URL.revokeObjectURL(a.href); a.remove(); }, 1500);
