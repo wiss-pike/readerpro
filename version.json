@@ -1,8 +1,8 @@
 {
-  "versionCode": 14,
-  "versionName": "1.6.7",
-  "apkUrl": "https://wiss-pike.github.io/Foliodawn-1.6.7.apk",
+  "versionCode": 15,
+  "versionName": "1.6.8",
+  "apkUrl": "https://wiss-pike.github.io/Foliodawn-1.6.8.apk",
   "sizeBytes": 1684127,
-  "sha256": "3F133180C78F824A4EFF25F52F837DB4B8E9140AE21A0B33BF834EF4E0E56632",
-  "notes": "正文区域在屏幕中居中，文字恢复常规排版；分页与连续滚动模式均生效。"
+  "sha256": "B9870D63D76841F85DC8A5DC04B62E0EAB49ABE739389804F57505C89B0E3405",
+  "notes": "正文区域恢复为原来的宽度占比，文字保持常规排版；分页与连续滚动模式均不受影响。"
 }
