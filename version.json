@@ -1,8 +1,8 @@
 {
-  "versionCode": 12,
-  "versionName": "1.6.5",
-  "apkUrl": "https://wiss-pike.github.io/Foliodawn-1.6.5.apk",
+  "versionCode": 13,
+  "versionName": "1.6.6",
+  "apkUrl": "https://wiss-pike.github.io/Foliodawn-1.6.6.apk",
   "sizeBytes": 1684127,
-  "sha256": "8A749F892C2B49158E09C15F6D31D5813139036D03C814575E18D86E400C6696",
-  "notes": "新增连续滚动翻页方式：像网页一样上下滑动阅读，保留选词、高亮、目录跳转与进度记忆，可在排版设置中随时与分页模式切换。"
+  "sha256": "C31B8537A3FAD3E87FCCD4C5EC589C30B5EDBF03CD079562A6F473E7C31B6117",
+  "notes": "阅读界面正文改为居中排版，分页与连续滚动模式均保持一致。"
 }
