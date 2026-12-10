@@ -1,8 +1,8 @@
 {
-  "versionCode": 11,
-  "versionName": "1.6.4",
-  "apkUrl": "https://wiss-pike.github.io/Foliodawn-1.6.4.apk",
-  "sizeBytes": 1667743,
-  "sha256": "D38A08A097A93BB79B0E3191CC10BC1FDA09E13263A8BB903ED25348B33CDE80",
-  "notes": "应用名称改为 Foliodawn；书架上的书籍统一使用暖金日光与翻开的书封面图。"
+  "versionCode": 12,
+  "versionName": "1.6.5",
+  "apkUrl": "https://wiss-pike.github.io/Foliodawn-1.6.5.apk",
+  "sizeBytes": 1684127,
+  "sha256": "8A749F892C2B49158E09C15F6D31D5813139036D03C814575E18D86E400C6696",
+  "notes": "新增连续滚动翻页方式：像网页一样上下滑动阅读，保留选词、高亮、目录跳转与进度记忆，可在排版设置中随时与分页模式切换。"
 }
