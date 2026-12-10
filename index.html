@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>书库 ReaderPro 1.1 · 本地电子书阅读器</title>
+<title>书库 ReaderPro 1.2 · 本地电子书阅读器</title>
 <style>
   :root{
     --bg:#0e1116; --panel:#161b22; --line:#232a34;
@@ -124,7 +124,7 @@
       <rect x="50" y="64" width="16" height="4.5" rx="2" fill="#5B8DEF"/>
     </svg>
   </div>
-  <h1>书库 ReaderPro<span class="ver">v1.1</span></h1>
+  <h1>书库 ReaderPro<span class="ver">v1.2</span></h1>
   <p class="sub">本地 EPUB / PDF / FB2 / TXT 阅读器 · 无广告 · 不联网 · 自用</p>
 
   <div class="btns">
@@ -185,12 +185,16 @@
   <p style="font-size:13px;color:var(--muted);margin-bottom:10px">
     下载后可核对 SHA-256，确保文件完整：
   </p>
-  <p><code>22520C0D5ADE6CCAC0B733F06A2CB602DB6D40B5AF1F42D9BEF7630CD45EFA42</code></p>
+  <p><code>B5E3AFD525AB104C2310BCF4CFB46D720CE37C96B3E48C3F65E69883DEF9E6E7</code></p>
 </section>
 
 <section>
   <h2>更新记录</h2>
   <div class="log">
+    <h3>v1.2</h3>
+    <ul>
+      <li>修复：EPUB 的纯图片封面页不再被当作第一章（此前打开书只显示页眉的 cover 和空白页）</li>
+    </ul>
     <h3>v1.1</h3>
     <ul>
       <li>修复：导入不再依赖文件扩展名，改为按内容嗅探（此前文件名被系统改写会导致静默导入失败）</li>
@@ -215,7 +219,7 @@
 <script>
 // APK 以 base64 内嵌，点击时转 Blob 下载，单文件即可分发
 // 部署版：APK 与本页面同目录，直接链接下载
-function dl(){ location.href="ReaderPro-1.1.apk"; }
+function dl(){ location.href="ReaderPro-1.2.apk"; }
 function dl_unused(){
   const bin = atob(B64);
   const bytes = new Uint8Array(bin.length);
@@ -223,7 +227,7 @@ function dl_unused(){
   const blob = new Blob([bytes], {type: 'application/vnd.android.package-archive'});
   const a = document.createElement('a');
   a.href = URL.createObjectURL(blob);
-  a.download = 'ReaderPro-1.1.apk';
+  a.download = 'ReaderPro-1.2.apk';
   document.body.appendChild(a);
   a.click();
   setTimeout(() => { URL.revokeObjectURL(a.href); a.remove(); }, 1500);
