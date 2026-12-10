@@ -1,8 +1,8 @@
 {
-  "versionCode": 6,
-  "versionName": "1.5",
-  "apkUrl": "https://wiss-pike.github.io/ReaderPro-1.5.apk",
-  "sizeBytes": 1432375,
-  "sha256": "3D11F453755261852E96BD5299D683D7230C2F85D12E5613DEFC9C2D3E8F89A0",
-  "notes": "维护发布，更新 Android 安装包与发布页至 1.5。"
+  "versionCode": 7,
+  "versionName": "1.6",
+  "apkUrl": "https://wiss-pike.github.io/ReaderPro-1.6.apk",
+  "sizeBytes": 1489879,
+  "sha256": "8BDF37B4B92B9D0FB0C65D236188AAEED4F09105C6421EF281DC1671EF9BAB46",
+  "notes": "改版书架、阅读工具栏和排版设置。应用图标统一采用 SVG 矢量路径。"
 }
