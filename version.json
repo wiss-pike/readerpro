@@ -1,8 +1,8 @@
 {
-  "versionCode": 5,
-  "versionName": "1.4",
-  "apkUrl": "https://wiss-pike.github.io/ReaderPro-1.4.apk",
+  "versionCode": 6,
+  "versionName": "1.5",
+  "apkUrl": "https://wiss-pike.github.io/ReaderPro-1.5.apk",
   "sizeBytes": 1432375,
-  "sha256": "8634EBA3C18C786FA67BE8C1B2E83B3F1BDD0919F0871CA77CF8AB693D56F68B",
-  "notes": "修复：短章节点击屏幕无响应\n\n- 目录页、扉页、单行正文等不足一屏的章节，正文视图此前只有一行高，点击屏幕其余位置完全没反应\n- 现在正文视图撑满整个阅读区域，任意位置都能翻页\n\n另含 v1.3 的一键检查更新功能"
+  "sha256": "3D11F453755261852E96BD5299D683D7230C2F85D12E5613DEFC9C2D3E8F89A0",
+  "notes": "维护发布，更新 Android 安装包与发布页至 1.5。"
 }
